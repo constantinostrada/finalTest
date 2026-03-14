@@ -1,0 +1,38 @@
+{
+  "name": "finalTest",
+  "version": "1.0.0",
+  "description": "A production-ready HTML, CSS, JavaScript boilerplate project",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx live-server --port=3000 --host=localhost",
+    "build": "npm run minify-css && npm run minify-js",
+    "minify-css": "npx clean-css-cli -o dist/css/style.min.css src/css/style.css",
+    "minify-js": "npx terser src/js/main.js -o dist/js/main.min.js --compress --mangle",
+    "lint": "npx eslint src/js/**/*.js",
+    "lint:fix": "npx eslint src/js/**/*.js --fix",
+    "format": "npx prettier --write .",
+    "clean": "rm -rf dist",
+    "dev": "npm start"
+  },
+  "keywords": [
+    "html",
+    "css",
+    "javascript",
+    "boilerplate",
+    "frontend"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "clean-css-cli": "^5.6.2",
+    "eslint": "^8.57.0",
+    "live-server": "^1.2.2",
+    "prettier": "^3.2.5",
+    "terser": "^5.27.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

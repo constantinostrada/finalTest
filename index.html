@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="finalTest - A production-ready HTML, CSS, JavaScript application">
+    <meta name="author" content="">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="src/css/reset.css">
+    <link rel="stylesheet" href="src/css/style.css">
+    
+    <title>finalTest</title>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav__container">
+                <h1 class="nav__logo">finalTest</h1>
+                <ul class="nav__menu">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">About</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+                <button class="nav__toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section id="home" class="hero">
+            <div class="hero__container">
+                <h1 class="hero__title">Welcome to finalTest</h1>
+                <p class="hero__description">
+                    A production-ready boilerplate project built with HTML, CSS, and JavaScript
+                </p>
+                <button class="hero__cta btn btn--primary">Get Started</button>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="about__container">
+                <h2 class="about__title">About This Project</h2>
+                <div class="about__content">
+                    <p class="about__text">
+                        This is a clean, minimal but functional project structure following 
+                        best practices for modern web development.
+                    </p>
+                    <div class="about__features">
+                        <div class="feature">
+                            <h3 class="feature__title">Modern HTML5</h3>
+                            <p class="feature__description">Semantic markup with accessibility in mind</p>
+                        </div>
+                        <div class="feature">
+                            <h3 class="feature__title">Responsive CSS</h3>
+                            <p class="feature__description">Mobile-first design with CSS Grid and Flexbox</p>
+                        </div>
+                        <div class="feature">
+                            <h3 class="feature__title">Vanilla JavaScript</h3>
+                            <p class="feature__description">Modern ES6+ features and best practices</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <p class="footer__text">&copy; 2024 finalTest. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="src/js/main.js"></script>
+</body>
+</html>
